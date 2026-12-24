@@ -1,4 +1,4 @@
-# Spatial Pathfinding Tool — User Guide
+# Spatial Pathfinding - 3D A* Algorithm — User Guide
 
 <div align="center">
 
@@ -7,7 +7,7 @@
 </div>
 
 Thank you for using the “Spatial Pathfinding” Tool from TecMaid
-This guide is meant to help with the setup of the **Spatial Pathfinding Tool** in a scene
+This guide is meant to help with the setup of the **Spatial Pathfinding - 3D A-Star Algorithm Tool** in a scene
 quickly and easily to get familiar with the tool and explains the settings of the
 components.
 
@@ -79,7 +79,6 @@ A quick guide to set up an existing scene with a single Flying agent and a targe
 </div>
 
 * (Optional) Toggle **Show Grid** to visualize in Scene view.
-
 
 <div align="center">
 
@@ -184,7 +183,6 @@ see the eƯects of the changes:
 * LookAhead Distance: **3.5**
 * Turn Slowdown: **0.7**
 
-
 ## Pathing Manager global behaviour and performance
 These settings are rarely needed when starting out and meant for more advanced tweaking, mainly concerning the performance of the tool:
 * **Max Search Nodes** - limit A* exploration per request.
@@ -200,7 +198,6 @@ Euclidean with weight 1.1 is a solid default.
   * Safety Margin (start at **0.1-0.3 m**)
 * **Visualization:** toggles for raw/optimized/smoothed paths, colors, height oƯset.
 * **Performance: Max Batch Size** - requests solved per frame.
-
 
 ## Navigation Volume
 The navigation Volume defines the area the tool populates with nodes to check for
@@ -218,14 +215,12 @@ obstacles
 
 </div>
 
-
 ## The “Make It Move” Example (PathfindingTester)
 Using the pre-made PathfindingTester script when for a simple demo:
 1. Add the object with the PathfindingTester script anywhere.
 2. Assign Flying Agent (GameObject to fly) and the End Point (the Target).
 3. Optional: adjust Repath Interval (e.g., 1.0 s).
 4. Play and drag the Target - the agent follows.
-
 
 ## Agent behaviour script (Custom PathfindingTester)
 
@@ -285,7 +280,6 @@ The only thing required for the Pathfinding Tool to work are:
 1. A reference to the FlyingAgent
 2. The Vector3 position of the target
 3. Call the **SetDestination** function on the **FlyingAgent** in the Update-function
-
 
 ## Tips and Good Defaults
 * **Start small**
@@ -367,7 +361,6 @@ Yes. Add the **NavigationObstacle** component to them (requires a collider).
 **Will I need to write code?**
 
 Not to get started. Use **PathfindingTester** for a simple set up. Later call the SetDestination method from the **FlyingAgent** in your gameplay scripts in **Unity’s Update** method.
-
 
 ## Final Notes
 * Start with the default settings, then tune **FlyingAgent** for feel and **PathingManager** for performance.
